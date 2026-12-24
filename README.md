@@ -1,48 +1,50 @@
-# DocuForge Studio — Self-Hosted Long-Form 2K Documentary & Unlimited Local Dubbing Suite
+# DocuForge Studio v2.0.0 — Self-Hosted Universal AI Video, Shorts, Micro-Drama & Global Dubbing Engine
 
-> **Official Storefront & Live 45s Real Output Showcase:** https://studio.jbdatadocs.com  
+> **Official Storefront & Pricing Calculator:** https://studio.jbdatadocs.com  
+> **v2.0.0 Changelog & Live SHA-256 Builds:** https://studio.jbdatadocs.com/changelog.html  
 > **30% Lifetime Affiliate Program:** https://affiliates.creem.io/join/docuforge-studio  
 > **Support (Async English / Chinese):** `support@jbdatadocs.com`
 
-**DocuForge Studio** is a self-hosted production factory for creators, agencies, and faceless channels shipping **30–45 minute 2K investigative documentaries & long-form explainers** (finance, history, true crime, business, tech) plus **unlimited-minute multi-language dubbing** on Windows, macOS, and Linux — with zero monthly SaaS minute caps.
+**DocuForge Studio v2.0.0** is a self-hosted universal AI video production and strict **Intent-to-Artifact Acceptance** suite for Windows x64, macOS x64 (Intel & Apple Silicon via Rosetta 2), and Linux x64 — built with zero content lock-in, zero language lock-in, and zero monthly per-minute SaaS tax.
 
-*(This public repository hosts documentation, architecture benchmarks, and honest cost comparisons. Compiled cross-OS release packages are delivered via Ed25519 license activation at [studio.jbdatadocs.com](https://studio.jbdatadocs.com).)*
-
----
-
-## Why Self-Hosted vs. Mainstream Cloud Video Sites? (Straight Math)
-
-1. **Mainstream Cloud AI Video Sites**
-   - Script-to-video SaaS plans (`$49–$149/mo`) cap you at `50–200 min/month` (`$1–$3/min`), mostly stock templates, and extra languages burn double credits.
-   - Cinematic cloud generators (`$95/mo+`) burn `$15–$30+` per usable minute once you count rerolls — and weak prompts still output unusable clips.
-2. **What DocuForge Studio Ships (Built for Real Production)**
-   - **15–20 full 30–45 min 2K documentaries / month** (`500–700+` finished minutes) unattended on your own machine using our **API + 6-account Veo credit pool + Primary 0-credit Relaxed mode** workflow.
-   - **Real All-In Cost:** `~$13.27/ep` amortized on Google AI Ultra 20x (`~$13–$25/ep` all-in including LLM API at 15–20 eps/month).
-   - **Local & Cloud TTS Flexibility:** Local 48 kHz TTS (`VoxCPM2` / `Kokoro`) benchmarked on an RTX 4070 Ti (`~3–5s` per 10s speech). No strong GPU? Switch in 1 click to low-cost cloud TTS (`Edge-TTS` / `Gemini`) or Google Colab.
-   - **Adaptive Self-Healing Pipeline:** Auto-recovers broken frames, audio glitches, and mid-run drops without babysitting.
-   - **Unlimited-Minute Global Dubbing (Pack B):** 10 languages (`en / es / fr / de / pt / ja / ko / it / hi / ar`) with 48 kHz frame-locked `audio_lock` alignment and `-14 LUFS` mastering.
-3. **The Yardstick**
-   - Matching `600 min/month` of 2K moving-B-roll documentaries + localization + 75 teaser Shorts on cloud tools costs **`$1,800–$6,000+/mo`** (or `$5,000–$15,000/mo` with freelance editors) vs. **`$200–$300/mo` compute + a one-time license**.
+*(This public repository hosts documentation, architecture specs, and honest cost benchmarks. Compiled native binaries for all 3 OSes are delivered via Ed25519 license activation at [studio.jbdatadocs.com](https://studio.jbdatadocs.com).)*
 
 ---
 
-## Modular Licensing (One-Time Buyout or Monthly)
+## What's New in v2.0.0 (8 Mainstream Video Tracks + Acceptance Core)
 
-| Edition | Early-Bird Price | Regular Price | What's Included |
+1. **8 Universal Video Tracks (Any Language: EN / CJK / ES / JA / KO / EU)**
+   - **2K Investigative Documentaries** (10–45 min, 12 kinetic 2K HyperFrames templates, audited flagship run `~$13.27/ep` on Google AI Ultra 20x)
+   - **Standalone Multilingual 9:16 Shorts** with bold CJK/English karaoke ASS captions
+   - **Multi-Actor AI Micro-Dramas & Comic Dramas** (cast identity/voice lock + `lip_sync=True` dialogue vs. closed-mouth narration separation)
+   - **3D White-Model / Dance Motion Transfer & FL2V Outfit Switches** (`driving_video_clock` + full-spectrum bass music mastering without 120 Hz bass cut)
+   - **Talking-Head PiP Avatars**, **Split-Screen Retention Stories**, **Music Beat-Sync MVs**, and **Product Explainers**
+2. **Strict Intent-to-Artifact Acceptance & Auto-Repair Core**
+   - Deterministic signal checks (exact dimensions, anti-black/white collapse, 8-frame motion & anti-freeze check, driving-video sync, 48 kHz speech plausibility, FFT sub-120 Hz bass preservation) + VLM multimodal semantic audit against user prompts & reference images + budget-capped auto-rerolls exporting `audits/acceptance_report.json`.
+3. **3-Track Universal Compute + Zero-Manual-Setup Bootstrap**
+   - **1-Click Cloud Aggregators**: OpenRouter, fal.ai (FLUX + Wan-2.1-VACE + Kling), Replicate, SiliconFlow.
+   - **$0 Local / Free Stock**: Pexels/Pixabay + 2.5D Ken Burns + Kokoro/Edge TTS + local Ollama + native **ComfyUI Video** (3 shipped workflows: White-Model VACE, FL2V, Lip-Sync).
+   - **Plain-Text `custom_providers/` Bridge SDK + `docuforge bootstrap`**: Portable static FFmpeg & local voice auto-installer + root `AGENTS.md` onboarding SOP.
+   - **Optional PRO Track**: Google AI Ultra + Colab GPU for low-marginal-cost long-form runs.
+
+---
+
+## Modular Licensing (One-Time Lifetime Buyout or Monthly)
+
+| Edition | Early-Bird Price | Regular Price | What's Included (v2.0.0) |
 | :--- | :---: | :---: | :--- |
-| **Pack A — Script & Storyboard Studio** | **`$199`** | `$299` | Investigative research desk, Story Bible, Critic audit, YPP Scorecard |
-| **Pack B — Global Dub Studio** | **`$199`** | `$299` | Unlimited-minute local multi-language dubbing + 48 kHz audio lock |
-| **Basic** | **`$299`** | `$499` | Full pipeline · 1 OS build (Win / macOS / Linux) |
-| **Standard** | **`$599`** | `$899` | Full pipeline + 12 kinetic 2K templates + MCP agent bridge |
-| **Premium** | **`$899`** | `$1,299` | All 3 OS builds (Win + macOS + Linux) + Web UI + Full MCP + Pack A & B |
-| **Monthly Pass** | **`$99 / mo`** | `$129 / mo` | Full access without upfront buyout |
+| **Pack A — Script & Research Studio** | **`$199`** | `$299` | Keyless multi-source research, Outlier Radar, multilingual script & Shorts planner, YPP Scorecard |
+| **Pack B — Global Dub Studio** | **`$199`** | `$299` | Unlimited-minute local multi-language dubbing, 48 kHz audio lock, CJK karaoke ASS / Netflix SRT, Dark Web UI |
+| **Basic** | **`$299`** | `$499` | All 8 v2.0 video tracks CLI core + Signal/VLM Acceptance + 1-click presets + `custom_providers/` · 1 OS build |
+| **Standard** | **`$599`** | `$899` | Basic + Pack A + 12 kinetic 2K templates + 8 v2 presets + 3 ComfyUI video workflows + **14-tool MCP Server** · 1 OS build |
+| **Premium** | **`$899`** | `$1,299` | Standard + Pack B + 5-language Dark Web UI + **all 3 OS builds (Win + macOS + Linux x64)** + 1-on-1 onboarding |
+| **Monthly Pass** | **`$99 / mo`** | `$129 / mo` | Full v2.0 access (100% of Month 1 credited toward any lifetime upgrade) |
 
-- **Machine Transfer Policy:** 1 active machine at a time, with **1 free self-service machine rebind every 180 days**, 7-day offline grace period, and 14-day refund window on unactivated licenses.
-- **Open Feedback Program:** Post honest feedback or feature suggestions (no login required) on [studio.jbdatadocs.com/#reviews](https://studio.jbdatadocs.com/#reviews) — **adopted suggestions earn 10 full days of access** (10-day license key for non-buyers, or `+10 days` added to existing licenses).
+- **Machine Transfer & Refund Policy:** 1 active machine at a time, **1 free self-service machine rebind every 180 days**, 7-day offline grace period, and 14-day refund window on unactivated licenses (Creem Merchant of Record).
 
 ---
 
-## MCP & Multi-Agent Ready
-Includes an 8-tool MCP server (`doctor`, `outlier_radar`, `research`, `budget`, `run_episode`, `reroll_shot`, `dub`, `ypp_scorecard`) with ready-made configs for **Cursor, Claude Code, Cline, Codex, and Antigravity**.
+## 14-Tool Multi-Agent MCP Server Ready
+Ships ready-to-use MCP configs + root `AGENTS.md` auto-onboarding for **Antigravity, Claude Code, Cursor, Codex, and Cline** (`doctor`, `bootstrap`, `estimate_budget`, `outlier_radar`, `research`, `run_episode`, `produce_universal`, `shorts`, `verify_acceptance`, `reroll_shot`, `dub`, `ypp_scorecard`, and provider preset tools).
 
-👉 **Watch the live 45s real documentary output & calculate your episode cost:** https://studio.jbdatadocs.com
+👉 **Explore DocuForge Studio v2.0.0 & Live Build Manifest:** https://studio.jbdatadocs.com
