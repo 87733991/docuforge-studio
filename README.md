@@ -33,6 +33,8 @@
    - Video-native voice + 5–15s reference audio or uploaded-audio passthrough; BYOK cloud TTS chaining for static/card narration; masters at `-14 LUFS` with zero synthetic fan noise.
    - 15 dynamic HTML info cards (CJK, 9:16), pure-Go 2.5D cutout compositing, 1920×1440 3×4 QC contact sheet.
    - FCPXML v1.9 + OpenTimelineIO export with per-shot dialogue tracks, BCP-47 SRT/ASS subtitles, <= 58s 9:16 Shorts, UI Skills/Presets/Cards extensions, and a **17-tool local MCP server**.
+6. **Security Hardening & Isolation**
+   - Unified SSRF/DNS-rebinding and cross-origin credential-stripping guard, fail-closed `*os.Root` workspace jail across media and reference paths (verified on native Linux ext4 symlinks), network-isolated headless CDP card rendering, FFmpeg `-protocol_whitelist file`, atomic SQLite budget ledger guards, explicit MCP `--trust-workspace-config` trust boundary, and OSV dependency scan (`0` advisories).
 
 ## Known Limits (stated plainly)
 
