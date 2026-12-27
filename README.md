@@ -47,18 +47,18 @@
 
 | Package | OS | Filename | Size (Bytes) | SHA-256 |
 | :--- | :--- | :--- | ---: | :--- |
-| `full` | `win-x64` | `docuforge-full-4.0.0-win-x64.zip` | `10283657` | `97a23f9cf341224ba74b09288f17afcc10d65c4d7a433b41d5db6a2a59cf6ac1` |
-| `full` | `macos-arm64` | `docuforge-full-4.0.0-macos-arm64.tar.gz` | `8598289` | `9f798aeed2fc046e7adac832ce125b2aa54082c23ac8686508cd082d515b9184` |
-| `full` | `macos-x64` | `docuforge-full-4.0.0-macos-x64.tar.gz` | `9222769` | `31309e4ec51a34929db19796020f51beaa7fb30c76c0427087e1fade7f6e73d7` |
-| `full` | `linux-x64` | `docuforge-full-4.0.0-linux-x64.tar.gz` | `9172440` | `cdafaee12e5e813825aaf9ed7aacb2ea82fcf33d77cba9b286288a1e23cea72f` |
-| `pack_a` | `win-x64` | `docuforge-pack_a-4.0.0-win-x64.zip` | `10265204` | `a48f7e8f90ce88a87bfadb0df16f09c32641f54045d64b860ba2ee1ff65c20f8` |
-| `pack_a` | `macos-arm64` | `docuforge-pack_a-4.0.0-macos-arm64.tar.gz` | `8591426` | `ab4fa6a9fc6f86453cee58e65e991fd90cf7bf98839ececfe327062626a4c55e` |
-| `pack_a` | `macos-x64` | `docuforge-pack_a-4.0.0-macos-x64.tar.gz` | `9215896` | `850ab4a462f157034822cdac9e6d02de071348a52fb2302da90113fec1074ca4` |
-| `pack_a` | `linux-x64` | `docuforge-pack_a-4.0.0-linux-x64.tar.gz` | `9165562` | `537429ec7b43be911bfb1d55c943d9297b242d07aa38004259287eb4f40c18b9` |
-| `pack_b` | `win-x64` | `docuforge-pack_b-4.0.0-win-x64.zip` | `10283657` | `97a23f9cf341224ba74b09288f17afcc10d65c4d7a433b41d5db6a2a59cf6ac1` |
-| `pack_b` | `macos-arm64` | `docuforge-pack_b-4.0.0-macos-arm64.tar.gz` | `8598289` | `9f798aeed2fc046e7adac832ce125b2aa54082c23ac8686508cd082d515b9184` |
-| `pack_b` | `macos-x64` | `docuforge-pack_b-4.0.0-macos-x64.tar.gz` | `9222769` | `31309e4ec51a34929db19796020f51beaa7fb30c76c0427087e1fade7f6e73d7` |
-| `pack_b` | `linux-x64` | `docuforge-pack_b-4.0.0-linux-x64.tar.gz` | `9172440` | `cdafaee12e5e813825aaf9ed7aacb2ea82fcf33d77cba9b286288a1e23cea72f` |
+| `full` | `win-x64` | `docuforge-full-4.0.0-win-x64.zip` | `10482583` | `ea96f43a6b693451b49367112c107fa4662e3ed5015ce28d9063a0cf55213c8e` |
+| `full` | `macos-arm64` | `docuforge-full-4.0.0-macos-arm64.tar.gz` | `8798326` | `759d0bcd9a724725231fc4952707ab087574eeae87d480e481fa5d1cf46f91d6` |
+| `full` | `macos-x64` | `docuforge-full-4.0.0-macos-x64.tar.gz` | `9443636` | `87ae63d7d9d7f731c19c926971b57850363296a18fb2cfc1aa4b3b6cb80bef74` |
+| `full` | `linux-x64` | `docuforge-full-4.0.0-linux-x64.tar.gz` | `9386835` | `3bfc697b257bbf40f645e903e273ffcfa87cb5a35ea4795e858dcd3f6b401905` |
+| `pack_a` | `win-x64` | `docuforge-pack_a-4.0.0-win-x64.zip` | `10464130` | `7b94f6adae55144b36ca4ae8c2afb4338c7ef98540b4e5a6334419c0f24782dd` |
+| `pack_a` | `macos-arm64` | `docuforge-pack_a-4.0.0-macos-arm64.tar.gz` | `8791458` | `cd019ed7b9d88912874f0d0733c8542d7b409628fec9280d56b140ba0455e732` |
+| `pack_a` | `macos-x64` | `docuforge-pack_a-4.0.0-macos-x64.tar.gz` | `9436779` | `e927c31d90ae8633ddbb1a30c39e5a6b615271da45e7eb069de3fe844588f82c` |
+| `pack_a` | `linux-x64` | `docuforge-pack_a-4.0.0-linux-x64.tar.gz` | `9379918` | `7858a60c1de994316b5d4fc07fb7ba21b2a4eb2cd639a8c7c8ab5f846d3edd12` |
+| `pack_b` | `win-x64` | `docuforge-pack_b-4.0.0-win-x64.zip` | `10482583` | `ea96f43a6b693451b49367112c107fa4662e3ed5015ce28d9063a0cf55213c8e` |
+| `pack_b` | `macos-arm64` | `docuforge-pack_b-4.0.0-macos-arm64.tar.gz` | `8798326` | `759d0bcd9a724725231fc4952707ab087574eeae87d480e481fa5d1cf46f91d6` |
+| `pack_b` | `macos-x64` | `docuforge-pack_b-4.0.0-macos-x64.tar.gz` | `9443636` | `87ae63d7d9d7f731c19c926971b57850363296a18fb2cfc1aa4b3b6cb80bef74` |
+| `pack_b` | `linux-x64` | `docuforge-pack_b-4.0.0-linux-x64.tar.gz` | `9386835` | `3bfc697b257bbf40f645e903e273ffcfa87cb5a35ea4795e858dcd3f6b401905` |
 
 ---
 
