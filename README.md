@@ -71,7 +71,7 @@
 | **Basic** | **`$299`** | `$499` | All 7 guided doors CLI core + three entry routes + open BYOK · 1 OS build |
 | **Standard** | **`$599`** | `$899` | Basic + Pack A + 15 dynamic cards + 21 presets + custom ComfyUI slots + **17-tool MCP** + NLE handoff · 1 OS build |
 | **Premium** | **`$899`** | `$1,299` | Standard + Pack B + Dark Web UI + **all 4 OS builds** + 1-on-1 onboarding |
-| **Monthly Pass** | **`$99 / mo`** | `$129 / mo` | Full v4.0.0 access (100% of Month 1 credited toward any lifetime upgrade; renews online at job start) |
+| **Monthly Pass** | **`$39 / mo`** | `$99 / mo` | Full v4.0.0 access (100% of Month 1 credited toward any lifetime upgrade; renews online at job start) |
 
 - **Machine Transfer & Refund Policy:** 1 active machine at a time, **1 free self-service machine rebind every 180 days**, 7-day offline grace on lifetime licenses, and 14-day refund window on unactivated licenses (Creem Merchant of Record).
 
