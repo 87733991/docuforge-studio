@@ -66,14 +66,14 @@
 
 ## Modular Licensing (One-Time Lifetime Buyout or Monthly)
 
-| Edition | Early-Bird Price | Regular Price | What's Included (v4.0.0) |
-| :--- | :---: | :---: | :--- |
-| **Pack A — Script & Research Studio** | **`$199`** | `$299` | Research/script studio, `docu` preset defaults |
-| **Pack B — Global Dub Studio** | **`$199`** | `$299` | Multi-language dubbing with ducking mix + Web UI |
-| **Basic** | **`$299`** | `$499` | All 7 guided doors CLI core + three entry routes + open BYOK · 1 OS build |
-| **Standard** | **`$599`** | `$899` | Basic + Pack A + 15 dynamic cards + 21 presets + custom ComfyUI slots + **17-tool MCP** + NLE handoff · 1 OS build |
-| **Premium** | **`$899`** | `$1,299` | Standard + Pack B + Dark Web UI + **all 4 OS builds** + 1-on-1 onboarding |
-| **Monthly Pass** | **`$39 / mo`** | `$99 / mo` | Full v4.0.0 access (100% of Month 1 credited toward any lifetime upgrade; renews online at job start) |
+| Edition | Price (USD) | What's Included (v4.0.0) |
+| :--- | :---: | :--- |
+| **Pack A — Script & Research Studio** | **`$199`** | Research/script studio, `docu` preset defaults (lifetime, 1 OS build) |
+| **Pack B — Global Dub Studio** | **`$199`** | Multi-language dubbing with ducking mix + Web UI (lifetime, 1 OS build) |
+| **Basic** | **`$299`** | All 7 guided doors CLI core + three entry routes + open BYOK · 1 OS build (lifetime) |
+| **Standard** | **`$799`** | Basic + Pack A + 15 dynamic cards + 21 presets + custom ComfyUI slots + **17-tool MCP** + NLE handoff · 1 OS build (lifetime) |
+| **Premium** | **`$1,299`** | Standard + Pack B + Dark Web UI + **all 4 OS builds** + 1-on-1 onboarding (lifetime) |
+| **Monthly Plan (Standard)** | **`$149 / mo`** | Standard features + ongoing updates only (1 OS build; excludes Premium 4-OS bundle & Pack B Global Dubbing; 100% of Month 1 credited toward Standard or Premium lifetime upgrade within 30 days; renews online at job start) |
 
 - **Machine Transfer & Refund Policy:** 1 active machine at a time, **1 free self-service machine rebind every 180 days**, 7-day offline grace on lifetime licenses, and 14-day refund window on unactivated licenses (Creem Merchant of Record).
 
