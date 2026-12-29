@@ -1,79 +1,65 @@
-# DocuForge Studio v4.0.0 — Self-Hosted 7-Door Guided AI Video Production Suite
+# DocuForge Studio v4.0.1 — Self-Hosted 7-Door Guided AI Video Production Suite
 
 > **Official Storefront & Pricing:** https://studio.jbdatadocs.com
-> **v4.0.0 Changelog & SHA-256 Checksums:** https://studio.jbdatadocs.com/changelog.html
+> **v4.0.1 Changelog & SHA-256 Checksums:** https://studio.jbdatadocs.com/changelog.html
 > **30% Lifetime Affiliate Program:** https://affiliates.creem.io/join/docuforge-studio
 > **Support (Async English / Chinese):** `support@jbdatadocs.com`
 
-**DocuForge Studio v4.0.0** (released 2026-12-27) is a self-hosted AI video production suite shipped as a **pure static Go single binary** (`CGO_ENABLED=0`, zero Python/Node.js/C++ runtime for the core) for **Windows x64, macOS Apple Silicon (arm64), macOS Intel (x64), and Linux x64**. Bring your own models and keys — no per-minute SaaS tax, no vendor lock-in.
+**DocuForge Studio v4.0.1** (released 2026-12-29) is a self-hosted AI video production suite shipped as a **pure static Go single binary** (`CGO_ENABLED=0`, zero Python/Node.js/C++ runtime for the core) for **Windows x64, macOS Apple Silicon (arm64), macOS Intel (x64), and Linux x64**. Bring your own models and keys — no per-minute SaaS tax, no vendor lock-in.
 
-*(This public repository hosts documentation and specs. Compiled native binaries are delivered via Ed25519 license activation at [studio.jbdatadocs.com](https://studio.jbdatadocs.com). v3.0.0, v2.0.0, v1.1.0 and v1.0.0 remain available as rollback archives.)*
+*(This public repository hosts documentation and specs. Compiled native binaries are delivered via Ed25519 license activation at [studio.jbdatadocs.com](https://studio.jbdatadocs.com). v4.0.0, v3.0.0, v2.0.0, v1.1.0 and v1.0.0 remain available as rollback archives.)*
 
 ---
 
-## What's New in v4.0.0
+## What's New in v4.0.1
 
-1. **7-Door Guided Production Suite**
-   - `docu` — documentary production
-   - `drama` — multi-actor micro-drama
-   - `ugc` — product shorts with multiple opening variants
-   - `motion_mv` — beat-synced street-dance / music video
-   - `podcast` — silence jump-cut editing
-   - `screencast` — 60fps screen-recording tutorials with guided zoom
-   - `dubbing` — multi-language dubbing with ducking mix
-2. **Three Entry Routes + Two Guardrails (every door)**
-   - Research → script → produce, script → produce, or produce directly.
-   - One-click storyboard JSON template for external free LLMs (un-split plain text is blocked), plus a local free 0.01s pre-check and 7 track limit cards before production.
-3. **Four Quality Tiers, Single-Shot Reroll, Resume**
-   - `draft` 720p / `auto` 1080p / `hero` 2K / `ultra` 4K.
-   - Async `ReRollShot` (HTTP 202 + SSE) with model override or lossless live-action replacement upload; `JobCheckpoint` resume.
-4. **Open Compute, Zero VRAM Floor (BYOK)**
-   - Unified OpenAI-compatible gateway with dynamic `/models` probing, first-class `tela serve` endpoints, custom ComfyUI workflow JSON slots (`{{PROMPT}}`, `{{REF_AUDIO}}`, `{{REF_IMAGE}}`, `{{FIRST_FRAME}}`, `{{LAST_FRAME}}`, `{{WIDTH}}`, `{{HEIGHT}}`, `{{FRAMES}}`, `{{SEED}}`), plus FAL, Replicate, SiliconFlow and Pexels.
-5. **Clean Audio, Cards, QC, Handoff**
-   - Video-native voice + 5–15s reference audio or uploaded-audio passthrough; BYOK cloud TTS chaining for static/card narration; masters at `-14 LUFS` with zero synthetic fan noise.
-   - 15 dynamic HTML info cards (CJK, 9:16), pure-Go 2.5D cutout compositing, 1920×1440 3×4 QC contact sheet.
-   - FCPXML v1.9 + OpenTimelineIO export with per-shot dialogue tracks, BCP-47 SRT/ASS subtitles, <= 58s 9:16 Shorts, UI Skills/Presets/Cards extensions, and a **17-tool local MCP server**.
-6. **Security Hardening & Isolation**
-   - Unified SSRF/DNS-rebinding and cross-origin credential-stripping guard, fail-closed `*os.Root` workspace jail across media and reference paths (verified on native Linux ext4 symlinks), network-isolated headless CDP card rendering, FFmpeg `-protocol_whitelist file`, atomic SQLite budget ledger guards, explicit MCP `--trust-workspace-config` trust boundary, and OSV dependency scan (`0` advisories).
+- **Authoritative 4-Tier Licensing & Unified License Path**: Enforced SKU-authoritative matrix across CLI, Web UI, HTTP, and MCP (`Basic` 3 doors + 1080p + MCP/ReRoll/ComfyUI; `Standard`/`Monthly` 6 doors + 2K + Shorts/SRT + NLE + Extensions; `Premium` all 7 doors incl. `docu` + 4K + 30–120m Multi-Reel + all 4 OS builds). Unified `.docuforge_license.json` lookup (`explicit → wsDir → exeDir`).
+- **Out-of-Box Foundation & Network Safety**: 4-OS portable `ffmpeg`/`ffprobe` auto-bootstrap (verified SHA-256 archives), LAN/Tailscale URL guard allowlisting with strict `DialContext` IP checks, non-blocking `tools/bin` detection for MCP, Windows launcher port-collision fallback (`8860..8870`), and `useCDP` decoupling.
+- **Intake, External Free LLM JSON & Anti-PPT Script Gates**: `upl_*` resolution across all 6 upload fields, markdown fence stripping on 5 JSON entrypoints, full 12-template schema hints, evidence-density auto-duration (12–55m, capped `<=600s` outside Premium), multi-chapter `chXX_` prefix & Critic revision loop, strict anti-PPT ratios, and zero-allocation prompt guard scanning.
+- **Timeline, NTSC, Clean Audio & Single-Pass Encoding**: Fixed non-storyboard SRT distribution and silent-shot padding, remaining NTSC `60000/1001` & `29.97` paths, transparent `broll_hud_overlay` pass-through, dual-track duration guard, fail-loud MP4 `mdhd` checks, `O(1)` RF64 streaming audio audit, single-pass Closed-GOP H.264 delivery, and 5-asset `ReRollShot` sync.
+- **Native AV, Multi-Reel & Open Compute Adapters**: Speech-end preservation for video-native AV, multi-reel sample boundary calculation and SQLite checkpoint resume, `cast_anchors` and cross-reel `carry_last_frame`, crash recovery without double-billing, single-GPU `EvictLocalVRAM`, pre-spend budget gating, adaptive `429` backoff, and `tela serve` / ComfyUI / `openai_compat` / SiliconFlow / Fal / Replicate fixes (incl. `custom_9placeholders_example.json`).
+- **Visual Cards, Cover Thumbnails, QC & NLE Polish**: 15 HTML cards upgraded for `16:9`/`9:16` CJK and `fg_framed_fallback`, BrowserPool OS-native CJK `1280×720` `<=250KB` cover thumbnails, blocking QC failures, 16kHz `.wav` `whisper-cli` input with `-l <lang>`, Block DP balanced subtitles, NLE `<timeMap>`/`LinearTimeWarp.1`, relative shot-1 `FirstFramePath` resolution, shared `docu.ExtractDocxText`, and accurate `--url`/`--sha256` `whisper-cli` prompts.
+
+---
 
 ## Known Limits (stated plainly)
 
 - End-to-end acceptance was completed on **Windows (win-x64)**. macOS (`macos-arm64`, `macos-x64`) and Linux (`linux-x64`) builds are `CGO_ENABLED=0` cross-compiled; the unnotarized macOS build needs a Gatekeeper allowance on first open.
-- `ffmpeg`/`ffprobe` and optional `whisper-cli` are supplied by the buyer in `tools/bin` or installed via `docuforge bootstrap`.
+- `ffmpeg`/`ffprobe` auto-install via `docuforge bootstrap --install ffmpeg` (or manual placement in `tools/bin`). Optional `whisper-cli` is user-supplied in `tools/bin` or installed via `docuforge bootstrap --install whisper-cli --url <archive_url> --sha256 <hex>`.
 - If your OpenAI-compatible relay returns no `usage.cost`, the local ledger honestly shows `$0.00`; the real charge is in the relay dashboard.
 - Without `whisper-cli` or a VLM endpoint, speech parity (`stt_parity`) and VLM review (`vlm_qc`) show `SKIPPED` (`score: null`), not a fake pass.
 
 ## Release Packages (12)
 
-`full` / `pack_a` / `pack_b` × `win-x64` / `macos-arm64` / `macos-x64` / `linux-x64`, each with a published 64-character SHA-256 in the [changelog](https://studio.jbdatadocs.com/changelog.html) and the live manifest at `https://license.jbdatadocs.com/v1/download/manifest`. In v4.0.0, `full` and `pack_b` are byte-identical by design (entitlements are license-gated); `pack_a` keeps only the `docu` preset defaults.
+`full` / `pack_a` / `pack_b` × `win-x64` / `macos-arm64` / `macos-x64` / `linux-x64`, each with a published 64-character SHA-256 in the [changelog](https://studio.jbdatadocs.com/changelog.html) and the live manifest at `https://license.jbdatadocs.com/v1/download/manifest`. In v4.0.1, `full` and `pack_b` are byte-identical by design (entitlements are license-gated); `pack_a` and `pack_b` remain published for legacy license holders only.
 
 | Package | OS | Filename | Size (Bytes) | SHA-256 |
 | :--- | :--- | :--- | ---: | :--- |
-| `full` | `win-x64` | `docuforge-full-4.0.0-win-x64.zip` | `10482583` | `ea96f43a6b693451b49367112c107fa4662e3ed5015ce28d9063a0cf55213c8e` |
-| `full` | `macos-arm64` | `docuforge-full-4.0.0-macos-arm64.tar.gz` | `8798326` | `759d0bcd9a724725231fc4952707ab087574eeae87d480e481fa5d1cf46f91d6` |
-| `full` | `macos-x64` | `docuforge-full-4.0.0-macos-x64.tar.gz` | `9443636` | `87ae63d7d9d7f731c19c926971b57850363296a18fb2cfc1aa4b3b6cb80bef74` |
-| `full` | `linux-x64` | `docuforge-full-4.0.0-linux-x64.tar.gz` | `9386835` | `3bfc697b257bbf40f645e903e273ffcfa87cb5a35ea4795e858dcd3f6b401905` |
-| `pack_a` | `win-x64` | `docuforge-pack_a-4.0.0-win-x64.zip` | `10464130` | `7b94f6adae55144b36ca4ae8c2afb4338c7ef98540b4e5a6334419c0f24782dd` |
-| `pack_a` | `macos-arm64` | `docuforge-pack_a-4.0.0-macos-arm64.tar.gz` | `8791458` | `cd019ed7b9d88912874f0d0733c8542d7b409628fec9280d56b140ba0455e732` |
-| `pack_a` | `macos-x64` | `docuforge-pack_a-4.0.0-macos-x64.tar.gz` | `9436779` | `e927c31d90ae8633ddbb1a30c39e5a6b615271da45e7eb069de3fe844588f82c` |
-| `pack_a` | `linux-x64` | `docuforge-pack_a-4.0.0-linux-x64.tar.gz` | `9379918` | `7858a60c1de994316b5d4fc07fb7ba21b2a4eb2cd639a8c7c8ab5f846d3edd12` |
-| `pack_b` | `win-x64` | `docuforge-pack_b-4.0.0-win-x64.zip` | `10482583` | `ea96f43a6b693451b49367112c107fa4662e3ed5015ce28d9063a0cf55213c8e` |
-| `pack_b` | `macos-arm64` | `docuforge-pack_b-4.0.0-macos-arm64.tar.gz` | `8798326` | `759d0bcd9a724725231fc4952707ab087574eeae87d480e481fa5d1cf46f91d6` |
-| `pack_b` | `macos-x64` | `docuforge-pack_b-4.0.0-macos-x64.tar.gz` | `9443636` | `87ae63d7d9d7f731c19c926971b57850363296a18fb2cfc1aa4b3b6cb80bef74` |
-| `pack_b` | `linux-x64` | `docuforge-pack_b-4.0.0-linux-x64.tar.gz` | `9386835` | `3bfc697b257bbf40f645e903e273ffcfa87cb5a35ea4795e858dcd3f6b401905` |
+| `full` | `win-x64` | `docuforge-full-4.0.1-win-x64.zip` | `10979526` | `032e68e37b84b544abc2e178937c56327b6968a0b2ac1922c42783458f21eacc` |
+| `full` | `macos-arm64` | `docuforge-full-4.0.1-macos-arm64.tar.gz` | `9171023` | `70a3f8a69a6bafbf73fd41a33d2256ae26ef35435f73a66b4346d36a18ec6a36` |
+| `full` | `macos-x64` | `docuforge-full-4.0.1-macos-x64.tar.gz` | `9849624` | `2a9edecbfec7bcadf08814329f327f79da470bdfa83cd9329930456d7f4f4fd0` |
+| `full` | `linux-x64` | `docuforge-full-4.0.1-linux-x64.tar.gz` | `9791361` | `2c5e967bd11d7164d8e7b031352deae2902ba08b7b5b2052b011fc5bda8cd4eb` |
+| `pack_a` | `win-x64` | `docuforge-pack_a-4.0.1-win-x64.zip` | `10961039` | `07f2cc4dbbdd5f39a2363785d94e3dc4576ffd8966b955fb58d3ef95e1213a38` |
+| `pack_a` | `macos-arm64` | `docuforge-pack_a-4.0.1-macos-arm64.tar.gz` | `9163927` | `cb276da8653d028abb9b19a85c08806a3ec83fce0fb7deb23111d16a2834deb5` |
+| `pack_a` | `macos-x64` | `docuforge-pack_a-4.0.1-macos-x64.tar.gz` | `9842537` | `e44000b233e5eb11e574f40a59a5bc900d1cd6d52255dd784b11da0fa5f42548` |
+| `pack_a` | `linux-x64` | `docuforge-pack_a-4.0.1-linux-x64.tar.gz` | `9784288` | `13fef4bae1028b042fc4c2a721790be880cd9ff715e4894cbe9bb3c41350c88e` |
+| `pack_b` | `win-x64` | `docuforge-pack_b-4.0.1-win-x64.zip` | `10979526` | `032e68e37b84b544abc2e178937c56327b6968a0b2ac1922c42783458f21eacc` |
+| `pack_b` | `macos-arm64` | `docuforge-pack_b-4.0.1-macos-arm64.tar.gz` | `9171023` | `70a3f8a69a6bafbf73fd41a33d2256ae26ef35435f73a66b4346d36a18ec6a36` |
+| `pack_b` | `macos-x64` | `docuforge-pack_b-4.0.1-macos-x64.tar.gz` | `9849624` | `2a9edecbfec7bcadf08814329f327f79da470bdfa83cd9329930456d7f4f4fd0` |
+| `pack_b` | `linux-x64` | `docuforge-pack_b-4.0.1-linux-x64.tar.gz` | `9791361` | `2c5e967bd11d7164d8e7b031352deae2902ba08b7b5b2052b011fc5bda8cd4eb` |
 
 ---
 
-## Modular Licensing (One-Time Lifetime Buyout or Monthly)
+## Licensing (One-Time Lifetime Buyout or Monthly)
 
-| Edition | Price (USD) | What's Included (v4.0.0) |
+| Edition | Price (USD) | What's Included (v4.0.1) |
 | :--- | :---: | :--- |
-| **Pack A — Script & Research Studio** | **`$199`** | Research/script studio, `docu` preset defaults (lifetime, 1 OS build) |
-| **Pack B — Global Dub Studio** | **`$199`** | Multi-language dubbing with ducking mix + Web UI (lifetime, 1 OS build) |
-| **Basic** | **`$299`** | All 7 guided doors CLI core + three entry routes + open BYOK · 1 OS build (lifetime) |
-| **Standard** | **`$799`** | Basic + Pack A + 15 dynamic cards + 21 presets + custom ComfyUI slots + **17-tool MCP** + NLE handoff · 1 OS build (lifetime) |
-| **Premium** | **`$1,299`** | Standard + Pack B + Dark Web UI + **all 4 OS builds** + 1-on-1 onboarding (lifetime) |
-| **Monthly Plan (Standard)** | **`$149 / mo`** | Standard features + ongoing updates only (1 OS build; excludes Premium 4-OS bundle & Pack B Global Dubbing; 100% of Month 1 credited toward Standard or Premium lifetime upgrade within 30 days; renews online at job start) |
+| **Basic** | **`$299`** | 1 OS · Embedded Web UI + CLI · 3 doors (`motion_mv`, `screencast`, `dubbing`; imported dubbing `>600s`) · up to `1080p` · **includes 17-tool MCP, Async Single-Shot ReRoll & Custom ComfyUI Workflow Slot** (lifetime) |
+| **Standard** | **`$799`** | 1 OS · Basic + 3 commercial doors (`ugc`, `drama`, `podcast` — 6 doors total; imported dubbing & podcast `>600s`) · up to `2K` · **Auto 9:16 Shorts + multi-language SRT, Pro NLE (FCPXML v1.9 / OTIO) & Custom Extensions UI** (lifetime) |
+| **Monthly Plan (Standard)** | **`$149 / mo`** | Official-site-only · Exact **Standard** features + ongoing updates (excludes `docu`, `4K`, Multi-Reel & all-4-OS bundle; 100% of Month 1 credited toward Standard or Premium lifetime within 30 days; online renewal at job start) |
+| **Premium** | **`$1,299`** | **All 4 OS builds** · Standard + 7th door (**`docu` Documentary**) · exclusive **`4K`** · exclusive **30–120m Multi-Reel AI Long-Form Engine (Micro-Pilot + resume)** · 1-on-1 async onboarding + 14-day priority support (lifetime) |
+
+*(Legacy standalone Pack A / Pack B SKUs are retired from public sale; existing keys remain supported.)*
 
 - **Machine Transfer & Refund Policy:** 1 active machine at a time, **1 free self-service machine rebind every 180 days**, 7-day offline grace on lifetime licenses, and 14-day refund window on unactivated licenses (Creem Merchant of Record).
 
@@ -82,4 +68,4 @@
 ## 17-Tool Local MCP Server Ready
 Ships ready-to-use MCP configs + root `AGENTS.md` onboarding for **Antigravity, Claude Code, Cursor, Codex, and Cline**.
 
-👉 **Explore DocuForge Studio v4.0.0 & Live Build Manifest:** https://studio.jbdatadocs.com
+👉 **Explore DocuForge Studio v4.0.1 & Live Build Manifest:** https://studio.jbdatadocs.com
